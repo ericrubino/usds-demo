@@ -7,3 +7,6 @@ vendor/
 /web/profiles/contrib/
 /web/libraries/
 /web/core/
+
+/web/sites/*/files/
+/web/sites/*/private/
