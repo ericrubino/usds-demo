@@ -1,0 +1,22 @@
+uuid: d3220659-4848-4953-b599-c4501cef6b4c
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ecfr
+_core:
+  default_config_hash: nGE3EoPQQaQCuqTUtZgw0-KIzmrqdKDzdNQf2JyPUt4
+id: ecfr_primary_local_tasks
+theme: ecfr
+region: highlighted
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

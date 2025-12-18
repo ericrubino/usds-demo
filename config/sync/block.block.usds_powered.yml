@@ -1,0 +1,22 @@
+uuid: a02b3530-25cb-4ab8-97af-ef601aaafc77
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - usds
+_core:
+  default_config_hash: eYL19CLDyinGTWYQfBD1DswWzglEotE_kHnHx3AxTXM
+id: usds_powered
+theme: usds
+region: header_top
+weight: 0
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

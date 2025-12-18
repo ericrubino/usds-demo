@@ -1,0 +1,22 @@
+uuid: 99c4d290-db67-48e3-a08f-c37110ef74e9
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ecfr
+_core:
+  default_config_hash: eYL19CLDyinGTWYQfBD1DswWzglEotE_kHnHx3AxTXM
+id: ecfr_powered
+theme: ecfr
+region: header_top
+weight: 0
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

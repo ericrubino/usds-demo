@@ -1,0 +1,30 @@
+uuid: 2c77338c-5eca-446e-bad9-5471cd8e0b58
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.cfr_references.field_chapter
+    - taxonomy.vocabulary.cfr_references
+  module:
+    - text
+id: taxonomy_term.cfr_references.default
+targetEntityType: taxonomy_term
+bundle: cfr_references
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_chapter:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

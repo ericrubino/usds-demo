@@ -1,0 +1,29 @@
+uuid: b456cf30-c60a-401b-87d9-9eb90623ea59
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cfr_references
+    - node.type.ecfr_children
+    - taxonomy.vocabulary.cfr_references
+id: node.ecfr_children.field_cfr_references
+field_name: field_cfr_references
+entity_type: node
+bundle: ecfr_children
+label: 'cfr references'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      cfr_references: cfr_references
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

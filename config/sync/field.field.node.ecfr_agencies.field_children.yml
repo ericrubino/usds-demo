@@ -1,0 +1,29 @@
+uuid: 4b0d59da-c272-43e2-a3e3-bf58cd21bf5a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_children
+    - node.type.ecfr_agencies
+    - node.type.ecfr_children
+id: node.ecfr_agencies.field_children
+field_name: field_children
+entity_type: node
+bundle: ecfr_agencies
+label: Children
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      ecfr_children: ecfr_children
+    sort:
+      field: field_sortable_name
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

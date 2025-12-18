@@ -1,0 +1,22 @@
+uuid: 89d26849-2242-4e41-ade9-3ea22c81965b
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ecfr
+_core:
+  default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
+id: ecfr_breadcrumbs
+theme: ecfr
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

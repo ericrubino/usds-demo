@@ -1,0 +1,144 @@
+uuid: de26f0a6-ca85-49d5-8585-fb16af93df47
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.ecfr_agencies.field_cfr_references
+    - field.field.node.ecfr_agencies.field_children
+    - field.field.node.ecfr_agencies.field_display_name
+    - field.field.node.ecfr_agencies.field_short_name
+    - field.field.node.ecfr_agencies.field_slug
+    - field.field.node.ecfr_agencies.field_sortable_name
+    - node.type.ecfr_agencies
+  module:
+    - feeds_ex
+    - node
+label: 'ECFR Agencies'
+id: ecfr_agencies
+description: ''
+help: ''
+import_period: -1
+import_period_per_feed: false
+fetcher: http
+fetcher_configuration:
+  auto_detect_feeds: false
+  use_pubsubhubbub: false
+  always_download: false
+  fallback_hub: ''
+  request_timeout: 30
+parser: jsonpath
+parser_configuration:
+  context:
+    value: '$.nodes.[*]'
+  source_encoding:
+    - auto
+  display_errors: false
+  line_limit: 100
+processor: 'entity:node'
+processor_configuration:
+  values:
+    type: ecfr_agencies
+  langcode: en
+  insert_new: 1
+  update_existing: 2
+  update_non_existent: 'entity:unpublish_action:node'
+  skip_hash_check: false
+  skip_validation: false
+  skip_validation_types: {  }
+  authorize: true
+  revision: false
+  expire: -1
+  owner_feed_author: false
+  owner_id: 0
+custom_sources:
+  name:
+    value: name
+    label: name
+    machine_name: name
+    type: blank
+  short_name:
+    value: short_name
+    label: short_name
+    machine_name: short_name
+    type: blank
+  display_name:
+    value: display_name
+    label: display_name
+    machine_name: display_name
+    type: blank
+  sortable_name:
+    value: sortable_name
+    label: sortable_name
+    machine_name: sortable_name
+    type: blank
+  slug:
+    value: slug
+    label: slug
+    machine_name: slug
+    type: blank
+  children:
+    value: children
+    label: children
+    machine_name: children
+    type: blank
+  cfr_references:
+    value: cfr_references
+    label: cfr_references
+    machine_name: cfr_references
+    type: blank
+mappings:
+  -
+    target: title
+    map:
+      value: name
+    settings:
+      language: null
+    unique:
+      value: 1
+  -
+    target: field_short_name
+    map:
+      value: short_name
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: field_display_name
+    map:
+      value: display_name
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: field_sortable_name
+    map:
+      value: sortable_name
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: field_slug
+    map:
+      value: slug
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: field_children
+    map:
+      target_id: children
+    settings:
+      language: ''
+      reference_by: title
+      feeds_item: guid
+      autocreate: 0
+      autocreate_bundle: ecfr_children
+  -
+    target: field_cfr_references
+    map:
+      target_id: cfr_references
+    settings:
+      language: ''
+      reference_by: name
+      autocreate: 1
+      autocreate_bundle: cfr_references

@@ -1,0 +1,23 @@
+uuid: d4a991fa-3e03-4e7f-b648-a6da6c7bfbba
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - usds
+_core:
+  default_config_hash: pbbed0hdqGDF-_QWVVTWRAwgDIotFuAvWH5mWUZu0fA
+id: usds_search_form_wide
+theme: usds
+region: secondary_menu
+weight: -5
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (wide)'
+  label_display: '0'
+  provider: search
+  page_id: null
+visibility: {  }

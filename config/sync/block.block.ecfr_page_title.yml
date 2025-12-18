@@ -1,0 +1,20 @@
+uuid: e2d2795b-9b52-4348-bc04-15c4d47bddd8
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ecfr
+_core:
+  default_config_hash: 6aOgWsNTXjqrDm98TXSAjP6qd2nCijD1xw45MrnbK-Y
+id: ecfr_page_title
+theme: ecfr
+region: header_top
+weight: -5
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

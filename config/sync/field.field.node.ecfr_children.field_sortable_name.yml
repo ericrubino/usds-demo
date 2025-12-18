@@ -1,0 +1,19 @@
+uuid: 326edcc9-d97e-4313-a539-a76e3956e4dd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sortable_name
+    - node.type.ecfr_children
+id: node.ecfr_children.field_sortable_name
+field_name: field_sortable_name
+entity_type: node
+bundle: ecfr_children
+label: 'Sortable Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

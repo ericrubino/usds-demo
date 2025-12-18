@@ -1,0 +1,22 @@
+uuid: d82b40e2-318f-431e-9f0a-818dce84ac7a
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ecfr
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: ecfr_content
+theme: ecfr
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }
