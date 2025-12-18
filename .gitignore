@@ -1,5 +1,6 @@
 # Build artifacts
-node_modules
+node_modules/
+vendor/
 
 /web/modules/contrib/
 /web/themes/contrib/
