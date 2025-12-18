@@ -871,4 +871,4 @@ $databases['default']['default'] = array (
   'namespace' => 'Drupal\\mysql\\Driver\\Database\\mysql',
   'autoload' => 'core/modules/mysql/src/Driver/Database/mysql/',
 );
-$settings['config_sync_directory'] = 'sites/default/files/config_vs6vR8i2EMPf7OP-d1rL5svPklVSIt_31uGfLvV1ziQsmH2hxuW0Hje0fE_eof380aytufPyVQ/sync';
+$settings['config_sync_directory'] = '../config/sync';
