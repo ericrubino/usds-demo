@@ -1,4 +1,4 @@
-uuid: e6b904d9-a094-47a5-9485-04541fd8eb62
+uuid: c67c070d-57bf-4220-bed4-1df29c989320
 langcode: en
 status: true
 dependencies:
@@ -6,7 +6,7 @@ dependencies:
     - block_content
     - user
 _core:
-  default_config_hash: 04nFIsNzLdUjlangTCvxrNUJ9vRQldlR9gekgNrRsOM
+  default_config_hash: M40v7fFSz1d3AWG7BVYgglHAfF2lD5dzrjcEUZO-9OM
 id: block_content
 label: 'Content blocks'
 module: views
@@ -317,6 +317,17 @@ display:
           empty: true
           content: 'There are no content blocks available.'
           tokenize: false
+        block_content_listing_empty:
+          id: block_content_listing_empty
+          table: block_content
+          field: block_content_listing_empty
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: block_content_listing_empty
+          label: ''
+          empty: true
       sorts: {  }
       arguments: {  }
       filters:

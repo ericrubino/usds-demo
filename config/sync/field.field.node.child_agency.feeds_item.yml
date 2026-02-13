@@ -1,0 +1,23 @@
+uuid: a582339e-3e0e-4a77-9822-abfb4f826f82
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.feeds_item
+    - node.type.child_agency
+  module:
+    - feeds
+id: node.child_agency.feeds_item
+field_name: feeds_item
+entity_type: node
+bundle: child_agency
+label: 'Feeds item'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:feeds_feed'
+  handler_settings: {  }
+field_type: feeds_item

@@ -1,0 +1,19 @@
+uuid: 7233cb89-44d8-4e9d-97dd-14723e954f2b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_display_name
+    - node.type.agency
+id: node.agency.field_display_name
+field_name: field_display_name
+entity_type: node
+bundle: agency
+label: 'Display name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

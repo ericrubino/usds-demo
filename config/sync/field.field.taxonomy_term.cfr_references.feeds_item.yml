@@ -1,0 +1,23 @@
+uuid: 783e332b-0c3c-4dc2-9828-63e2232cc1ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.feeds_item
+    - taxonomy.vocabulary.cfr_references
+  module:
+    - feeds
+id: taxonomy_term.cfr_references.feeds_item
+field_name: feeds_item
+entity_type: taxonomy_term
+bundle: cfr_references
+label: 'Feeds item'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:feeds_feed'
+  handler_settings: {  }
+field_type: feeds_item

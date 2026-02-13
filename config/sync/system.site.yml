@@ -1,10 +1,10 @@
 _core:
   default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
 langcode: en
-uuid: 87331a72-b92c-4e38-8186-a91bdbb32321
-name: 'USDS Demo'
+uuid: 6951c7fe-1825-4ad4-9840-f2d0efb18a4c
+name: 'Drush Site-Install'
 mail: admin@example.com
-slogan: eCFR
+slogan: ''
 page:
   403: ''
   404: ''

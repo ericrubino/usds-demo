@@ -1,0 +1,130 @@
+uuid: fd83d2c9-0f2e-47dd-b55d-de666181ea62
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.cfr_references.field_cfr_chapter
+    - field.field.taxonomy_term.cfr_references.field_cfr_subtitle
+    - taxonomy.vocabulary.cfr_references
+  module:
+    - feeds_ex
+    - feeds_log
+    - feeds_tamper
+    - taxonomy
+third_party_settings:
+  feeds_log:
+    status: true
+    operations:
+      created: created
+      updated: updated
+      deleted: deleted
+      skipped: skipped
+      failed: failed
+      cleaned: cleaned
+    items:
+      created: created
+      updated: updated
+      deleted: deleted
+      skipped: skipped
+      failed: failed
+    source: true
+  feeds_tamper:
+    tampers:
+      9b547883-3e74-461c-9588-885fd1537736:
+        text: '[title] [subtitle] [chapter]'
+        uuid: 9b547883-3e74-461c-9588-885fd1537736
+        plugin: rewrite
+        source: term_name
+        weight: 0
+        label: Rewrite
+label: 'CFR reference'
+id: cfr_reference
+description: ''
+help: ''
+import_period: -1
+import_period_per_feed: false
+fetcher: http
+fetcher_configuration:
+  auto_detect_feeds: false
+  use_pubsubhubbub: false
+  always_download: false
+  fallback_hub: ''
+  request_timeout: 30
+parser: jsonpath
+parser_configuration:
+  context:
+    value: '$..cfr_references[*]'
+  source_encoding:
+    - auto
+  display_errors: false
+  line_limit: 100
+processor: 'entity:taxonomy_term'
+processor_configuration:
+  values:
+    vid: cfr_references
+  langcode: en
+  insert_new: 1
+  update_existing: 2
+  update_non_existent: _keep
+  skip_hash_check: false
+  skip_validation: false
+  skip_validation_types: {  }
+  authorize: false
+  revision: false
+  expire: -1
+  owner_feed_author: false
+  owner_id: 0
+custom_sources:
+  title:
+    value: title
+    label: title
+    machine_name: title
+    type: json
+  name:
+    value: name
+    label: name
+    machine_name: name
+    type: json
+  chapter:
+    value: chapter
+    label: chapter
+    machine_name: chapter
+    type: json
+  '':
+    value: ''
+    label: ''
+    machine_name: ''
+    type: blank
+  term_name:
+    value: 'Term Name'
+    label: 'Term Name'
+    machine_name: term_name
+    type: blank
+  subtitle:
+    value: subtitle
+    label: subtitle
+    machine_name: subtitle
+    type: json
+mappings:
+  -
+    target: field_cfr_chapter
+    map:
+      value: chapter
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: name
+    map:
+      value: term_name
+    settings:
+      language: null
+    unique:
+      value: 1
+  -
+    target: field_cfr_subtitle
+    map:
+      value: subtitle
+    settings:
+      language: null
+    unique: {  }

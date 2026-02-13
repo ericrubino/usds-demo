@@ -1,4 +1,4 @@
-uuid: 50277489-2e76-4bcc-9e0d-6da0f45d8472
+uuid: 7b779d89-826e-46b9-9dfd-5926ad6ad0f5
 langcode: en
 status: true
 dependencies:
@@ -9,7 +9,7 @@ dependencies:
     - image
     - user
 _core:
-  default_config_hash: Yj33guGRXeB-uq182k6bwtAUtKGpO17nkYxn8FnjhBM
+  default_config_hash: FaQ9Ptcpxpg30AtiqRDtl_8zbJArHP1LPfug_s59TOA
 id: user.user.default
 targetEntityType: user
 bundle: user
@@ -17,6 +17,9 @@ mode: default
 content:
   account:
     weight: -10
+    region: content
+  contact:
+    weight: 5
     region: content
   language:
     weight: 0

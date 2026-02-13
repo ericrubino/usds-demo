@@ -1,0 +1,20 @@
+uuid: 55bd9d9c-57e4-45c7-9fdd-c8eafc4440b4
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_cfr_reference
+field_name: field_cfr_reference
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

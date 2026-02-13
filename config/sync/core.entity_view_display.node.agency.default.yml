@@ -1,0 +1,76 @@
+uuid: 560d79ef-7341-4882-8bbd-a2ec369d8c74
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.agency.feeds_item
+    - field.field.node.agency.field_cfr_reference
+    - field.field.node.agency.field_children
+    - field.field.node.agency.field_display_name
+    - field.field.node.agency.field_short_name
+    - field.field.node.agency.field_slug
+    - field.field.node.agency.field_sortable_name
+    - node.type.agency
+  module:
+    - user
+id: node.agency.default
+targetEntityType: node
+bundle: agency
+mode: default
+content:
+  field_cfr_reference:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_children:
+    type: entity_reference_entity_view
+    label: inline
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_display_name:
+    type: basic_string
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_short_name:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_slug:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_sortable_name:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+hidden:
+  feeds_item: true

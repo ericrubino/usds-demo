@@ -1,16 +1,15 @@
-uuid: 279ed6bb-3cc4-46fe-abfa-f901c6dd2e00
+uuid: 4e3e3b61-630a-4b7e-9592-400a5d04b9d6
 langcode: en
 status: true
 dependencies:
   config:
-    - core.entity_view_mode.node.rss
     - core.entity_view_mode.node.teaser
   module:
     - node
     - taxonomy
     - user
 _core:
-  default_config_hash: 3o-ZjKjvMBpgaHiS3k8RvejhwJB4yX81fbjQjWc-tC8
+  default_config_hash: KejdxDJQmx8SaO-t83OVekLw6ar4ldjmsJMGcotGxnQ
 id: taxonomy_term
 label: 'Taxonomy term'
 module: taxonomy
@@ -281,7 +280,7 @@ display:
         type: node_rss
         options:
           relationship: none
-          view_mode: rss
+          view_mode: default
       query:
         type: views_query
         options: {  }

@@ -1,0 +1,19 @@
+uuid: ea8fe547-b343-46cc-8cf6-8fe35f10dc00
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_cfr_title
+    - taxonomy.vocabulary.cfr_references
+id: taxonomy_term.cfr_references.field_cfr_title
+field_name: field_cfr_title
+entity_type: taxonomy_term
+bundle: cfr_references
+label: 'CFR title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

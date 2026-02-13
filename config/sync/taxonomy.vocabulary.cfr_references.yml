@@ -1,8 +1,8 @@
-uuid: cc7c7903-76ac-457e-98b5-07c1dccff1d8
+uuid: 01104510-9ff1-4051-9a4a-1a2fcd7dd73d
 langcode: en
 status: true
 dependencies: {  }
-name: 'cfr references'
+name: 'CFR References'
 vid: cfr_references
 description: null
 weight: 0

@@ -1,4 +1,4 @@
-uuid: 36e8c93f-b082-46e7-9deb-02cb6db87103
+uuid: 8861a5b1-1097-4ee3-bd5f-cbd311f56346
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
   module:
     - ckeditor5
 _core:
-  default_config_hash: 4mmJmN8kEiUf9aytnx0QPOORBNL5JaF_ijXRwOm2stg
+  default_config_hash: lurcn8yf33g3Dkzdc55cTfJa9salGp9ytSYyG1s7QMI
 format: full_html
 editor: ckeditor5
 settings:
@@ -92,7 +92,6 @@ settings:
       properties:
         reversed: true
         startIndex: true
-        styles: true
       multiBlock: true
     ckeditor5_sourceEditing:
       allowed_tags: {  }

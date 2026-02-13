@@ -1,0 +1,66 @@
+uuid: 4d5845ea-1b6c-4559-a314-25c185f3d469
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.child_agency.feeds_item
+    - field.field.node.child_agency.field_cfr_reference
+    - field.field.node.child_agency.field_display_name
+    - field.field.node.child_agency.field_short_name
+    - field.field.node.child_agency.field_slug
+    - field.field.node.child_agency.field_sortable_name
+    - node.type.child_agency
+  module:
+    - user
+id: node.child_agency.default
+targetEntityType: node
+bundle: child_agency
+mode: default
+content:
+  field_cfr_reference:
+    type: entity_reference_entity_view
+    label: inline
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_display_name:
+    type: basic_string
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_short_name:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_slug:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_sortable_name:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+hidden:
+  feeds_item: true

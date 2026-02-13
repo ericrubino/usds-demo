@@ -1,0 +1,207 @@
+uuid: e9f82d8c-f6ba-49d7-ab96-0b84e967712c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.agency.field_cfr_reference
+    - field.field.node.agency.field_children
+    - field.field.node.agency.field_display_name
+    - field.field.node.agency.field_short_name
+    - field.field.node.agency.field_slug
+    - field.field.node.agency.field_sortable_name
+    - node.type.agency
+  module:
+    - feeds_ex
+    - feeds_log
+    - feeds_tamper
+    - node
+third_party_settings:
+  feeds_log:
+    status: true
+    operations:
+      created: created
+      updated: updated
+      deleted: deleted
+      skipped: skipped
+      failed: failed
+      cleaned: cleaned
+    items:
+      created: created
+      updated: updated
+      deleted: deleted
+      skipped: skipped
+      failed: failed
+    source: true
+  feeds_tamper:
+    tampers:
+      8222eb65-70dd-41e0-aec3-fc33e32db30b:
+        text: '[title] [subtitle] [chapter]'
+        uuid: 8222eb65-70dd-41e0-aec3-fc33e32db30b
+        plugin: rewrite
+        source: cfr_references_chapter
+        weight: 0
+        label: Rewrite
+label: Agency
+id: a
+description: 'Feed to import parent agencies'
+help: ''
+import_period: -1
+import_period_per_feed: false
+fetcher: http
+fetcher_configuration:
+  auto_detect_feeds: false
+  use_pubsubhubbub: false
+  always_download: false
+  fallback_hub: ''
+  request_timeout: 30
+parser: jsonpath
+parser_configuration:
+  context:
+    value: '$.agencies.*'
+  source_encoding:
+    - auto
+  display_errors: false
+  line_limit: 100
+processor: 'entity:node'
+processor_configuration:
+  values:
+    type: agency
+  langcode: en
+  insert_new: 1
+  update_existing: 2
+  update_non_existent: 'entity:unpublish_action:node'
+  skip_hash_check: false
+  skip_validation: false
+  skip_validation_types: {  }
+  authorize: true
+  revision: false
+  expire: -1
+  owner_feed_author: false
+  owner_id: 0
+custom_sources:
+  name:
+    value: name
+    label: name
+    machine_name: name
+    type: json
+  short_name:
+    value: short_name
+    label: short_name
+    machine_name: short_name
+    type: json
+  display_name:
+    value: display_name
+    label: display_name
+    machine_name: display_name
+    type: json
+  sortable_name:
+    value: sortable_name
+    label: sortable_name
+    machine_name: sortable_name
+    type: json
+  slug:
+    value: slug
+    label: slug
+    machine_name: slug
+    type: json
+  children:
+    value: children
+    label: children
+    machine_name: children
+    type: json
+  children_name:
+    value: 'children[*].name'
+    label: 'children[*].name'
+    machine_name: children_name
+    type: blank
+  '':
+    value: 'children[*].name'
+    label: 'children[*].name'
+    machine_name: ''
+    type: json
+  children_name2:
+    value: 'children[*].name'
+    label: 'children[*].name'
+    machine_name: children_name2
+    type: blank
+  children_name3:
+    value: children.name
+    label: children.name
+    machine_name: children_name3
+    type: json
+  children_name4:
+    value: children.name
+    label: children.name
+    machine_name: children_name4
+    type: json
+  children_name5:
+    value: 'children[*].name'
+    label: 'children[*].name'
+    machine_name: children_name5
+    type: json
+  cfr_references_title:
+    value: cfr_references.title
+    label: cfr_references.title
+    machine_name: cfr_references_title
+    type: json
+  cfr_references_chapter:
+    value: cfr_references.chapter
+    label: cfr_references.chapter
+    machine_name: cfr_references_chapter
+    type: json
+mappings:
+  -
+    target: title
+    map:
+      value: name
+    settings:
+      language: null
+    unique:
+      value: 1
+  -
+    target: field_short_name
+    map:
+      value: short_name
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: field_display_name
+    map:
+      value: display_name
+    settings:
+      language: null
+  -
+    target: field_sortable_name
+    map:
+      value: sortable_name
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: field_slug
+    map:
+      value: slug
+    settings:
+      language: null
+    unique: {  }
+  -
+    target: field_children
+    map:
+      target_id: children_name5
+    settings:
+      language: null
+      reference_by: title
+      feeds_item: false
+      autocreate: false
+      autocreate_bundle: child_agency
+  -
+    target: field_cfr_reference
+    map:
+      target_id: cfr_references_chapter
+    settings:
+      language: null
+      reference_by: name
+      feeds_item: false
+      autocreate: false
+      autocreate_bundle: cfr_references

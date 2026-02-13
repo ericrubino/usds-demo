@@ -1,4 +1,4 @@
-uuid: 1516161e-7522-483e-92a7-48935321e17d
+uuid: 7147608f-2300-43d3-871b-0af579c41c39
 langcode: en
 status: true
 dependencies:
@@ -6,11 +6,12 @@ dependencies:
     - filter.format.restricted_html
   module:
     - comment
+    - contact
     - filter
     - search
     - system
 _core:
-  default_config_hash: xLG41YbRo2NP-0SgRNTkMzLEuaeibanGXgUTbdIcIIg
+  default_config_hash: 6WavjUYXIegP9AAg2zXGx54MWIVoomC3SZhNiqe-Dyk
 id: anonymous
 label: 'Anonymous user'
 weight: 0
@@ -18,5 +19,6 @@ is_admin: false
 permissions:
   - 'access comments'
   - 'access content'
+  - 'access site-wide contact form'
   - 'search content'
   - 'use text format restricted_html'

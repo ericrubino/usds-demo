@@ -1,9 +1,12 @@
-uuid: 09964f44-f559-4cb7-9fba-f25f0e2e18d9
+uuid: c5e456dc-999c-4ba8-9856-9dc5af257bf0
 langcode: en
 status: true
 dependencies:
   config:
-    - field.field.taxonomy_term.cfr_references.field_chapter
+    - field.field.taxonomy_term.cfr_references.feeds_item
+    - field.field.taxonomy_term.cfr_references.field_cfr_chapter
+    - field.field.taxonomy_term.cfr_references.field_cfr_subtitle
+    - field.field.taxonomy_term.cfr_references.field_cfr_title
     - taxonomy.vocabulary.cfr_references
   module:
     - path
@@ -14,16 +17,32 @@ bundle: cfr_references
 mode: default
 content:
   description:
-    type: text_textfield
-    weight: 0
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_cfr_chapter:
+    type: string_textfield
+    weight: 3
     region: content
     settings:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_chapter:
+  field_cfr_subtitle:
     type: string_textfield
-    weight: 101
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_cfr_title:
+    type: string_textfield
+    weight: 1
     region: content
     settings:
       size: 60
@@ -31,7 +50,7 @@ content:
     third_party_settings: {  }
   name:
     type: string_textfield
-    weight: -5
+    weight: 0
     region: content
     settings:
       size: 60
@@ -39,15 +58,16 @@ content:
     third_party_settings: {  }
   path:
     type: path
-    weight: 30
+    weight: 5
     region: content
     settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 100
+    weight: 6
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  feeds_item: true

@@ -1,4 +1,4 @@
-uuid: e6238e04-9a08-4f5a-90c0-9bf206548934
+uuid: 04f006d5-b3bc-42f0-8786-e455e4d16329
 langcode: en
 status: true
 dependencies:
@@ -6,13 +6,14 @@ dependencies:
     - filter.format.basic_html
   module:
     - comment
+    - contact
     - file
     - filter
     - search
     - shortcut
     - system
 _core:
-  default_config_hash: hcfESiA8tr3D1muRk2KF7tbcun16ZJlG1R5SzKGed6g
+  default_config_hash: cFrlqjtkTfvY3RGccjJkPf1SGIfJ942IrxTLWAO4mgA
 id: authenticated
 label: 'Authenticated user'
 weight: 1
@@ -21,6 +22,7 @@ permissions:
   - 'access comments'
   - 'access content'
   - 'access shortcuts'
+  - 'access site-wide contact form'
   - 'delete own files'
   - 'post comments'
   - 'search content'

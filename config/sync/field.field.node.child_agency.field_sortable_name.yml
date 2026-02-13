@@ -1,0 +1,19 @@
+uuid: 213ed268-d338-4fc0-8129-8d942f4494f5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sortable_name
+    - node.type.child_agency
+id: node.child_agency.field_sortable_name
+field_name: field_sortable_name
+entity_type: node
+bundle: child_agency
+label: 'Sortable name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

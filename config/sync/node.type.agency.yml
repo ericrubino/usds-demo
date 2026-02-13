@@ -1,0 +1,18 @@
+uuid: cc9a8955-4170-458f-9cca-560a5146d7aa
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Agency
+type: agency
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

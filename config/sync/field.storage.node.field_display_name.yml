@@ -1,4 +1,4 @@
-uuid: ac9672f6-d9b1-4aa9-ac0b-0f6c7e53b67a
+uuid: ac74377d-589a-446c-b986-545df33831a7
 langcode: en
 status: true
 dependencies:
@@ -7,11 +7,9 @@ dependencies:
 id: node.field_display_name
 field_name: field_display_name
 entity_type: node
-type: string
+type: string_long
 settings:
-  max_length: 255
   case_sensitive: false
-  is_ascii: false
 module: core
 locked: false
 cardinality: 1
