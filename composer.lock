@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ed89672f98811d53e538c82b1feec644",
+    "content-hash": "e79e24d114e18c727e9e48e95a247a92",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1209,64 +1209,6 @@
             "time": "2024-02-05T11:35:39+00:00"
         },
         {
-            "name": "drupal/classy",
-            "version": "2.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/classy.git",
-                "reference": "2.0.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/classy-2.0.0.zip",
-                "reference": "2.0.0",
-                "shasum": "d1aade177c5735c3de953b00d3ade323ca711db1"
-            },
-            "require": {
-                "drupal/core": "^10.3 || ^11",
-                "drupal/stable": "^2.1"
-            },
-            "type": "drupal-theme",
-            "extra": {
-                "drupal": {
-                    "version": "2.0.0",
-                    "datestamp": "1744243951",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "bnjmnm",
-                    "homepage": "https://www.drupal.org/user/2369194"
-                },
-                {
-                    "name": "davidhernandez",
-                    "homepage": "https://www.drupal.org/user/274559"
-                },
-                {
-                    "name": "lauriii",
-                    "homepage": "https://www.drupal.org/user/1078742"
-                },
-                {
-                    "name": "smustgrave",
-                    "homepage": "https://www.drupal.org/user/3252890"
-                }
-            ],
-            "description": "The Classy base theme from Drupal 8/9 moved to contrib",
-            "homepage": "https://drupal.org/project/classy",
-            "support": {
-                "source": "https://git.drupalcode.org/project/classy",
-                "issues": "https://drupal.org/project/issues/classy"
-            }
-        },
-        {
             "name": "drupal/core",
             "version": "11.2.10",
             "source": {
@@ -2005,62 +1947,6 @@
             ]
         },
         {
-            "name": "drupal/stable",
-            "version": "2.1.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/stable.git",
-                "reference": "2.1.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/stable-2.1.0.zip",
-                "reference": "2.1.0",
-                "shasum": "fb2b010190e492e976e1db9692a8a46d5b7d15bb"
-            },
-            "require": {
-                "drupal/core": "^10.3 || ^11"
-            },
-            "type": "drupal-theme",
-            "extra": {
-                "drupal": {
-                    "version": "2.1.0",
-                    "datestamp": "1721202956",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "bnjmnm",
-                    "homepage": "https://www.drupal.org/user/2369194"
-                },
-                {
-                    "name": "lauriii",
-                    "homepage": "https://www.drupal.org/user/1078742"
-                },
-                {
-                    "name": "rajeshreeputra",
-                    "homepage": "https://www.drupal.org/user/3418561"
-                },
-                {
-                    "name": "star-szr",
-                    "homepage": "https://www.drupal.org/user/1167326"
-                }
-            ],
-            "description": "A base theme using Drupal core markup and CSS.",
-            "homepage": "https://www.drupal.org/project/stable",
-            "support": {
-                "source": "https://git.drupalcode.org/project/stable"
-            }
-        },
-        {
             "name": "drupal/tamper",
             "version": "1.0.0-beta2",
             "source": {
@@ -2119,108 +2005,6 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/tamper",
                 "issues": "http://drupal.org/project/issues/tamper"
-            }
-        },
-        {
-            "name": "drupal/uswds",
-            "version": "3.2.2",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/uswds.git",
-                "reference": "3.2.2"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/uswds-3.2.2.zip",
-                "reference": "3.2.2",
-                "shasum": "119fa08bf5d7c6374945aac87ca64060db8b2655"
-            },
-            "require": {
-                "drupal/classy": "^2.0",
-                "drupal/core": "^9.0 || ^10.0 || ^11"
-            },
-            "type": "drupal-theme",
-            "extra": {
-                "drupal": {
-                    "version": "3.2.2",
-                    "datestamp": "1762528487",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "brockfanning",
-                    "homepage": "https://www.drupal.org/user/709486"
-                },
-                {
-                    "name": "Irisibk",
-                    "homepage": "https://www.drupal.org/user/1175178"
-                },
-                {
-                    "name": "jaydarnell",
-                    "homepage": "https://www.drupal.org/user/667566"
-                },
-                {
-                    "name": "jrglasgow",
-                    "homepage": "https://www.drupal.org/user/36590"
-                }
-            ],
-            "description": "Drupal theme for the U.S. Web Design Standards library v2.x.",
-            "homepage": "https://www.drupal.org/project/uswds",
-            "support": {
-                "source": "http://cgit.drupalcode.org/uswds",
-                "issues": "https://www.drupal.org/project/issues/uswds?categories=All"
-            }
-        },
-        {
-            "name": "drupal/uswds_base",
-            "version": "3.10.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/uswds_base.git",
-                "reference": "3.10.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/uswds_base-3.10.0.zip",
-                "reference": "3.10.0",
-                "shasum": "7e0772426f1f5e28ea83f89d6b647514bad3b8f4"
-            },
-            "require": {
-                "drupal/core": "^10 || ^11"
-            },
-            "type": "drupal-theme",
-            "extra": {
-                "drupal": {
-                    "version": "3.10.0",
-                    "datestamp": "1742225409",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "mferanda",
-                    "homepage": "https://www.drupal.org/user/3541484"
-                }
-            ],
-            "description": "Drupal USWDS Base Theme - The U.S. Web Design System provides design guidelines and code to help you quickly create trustworthy, accessible, and consistent digital government services.",
-            "homepage": "https://www.drupal.org/project/uswds_base",
-            "support": {
-                "source": "https://git.drupalcode.org/project/uswds_base"
             }
         },
         {
